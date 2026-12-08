@@ -47,8 +47,6 @@ Linux, AWS, Docker 등을 활용한 서버 환경 구성에 관심이 있으며,
 - Nginx와 Backend 서비스 연결
 - 서버 실행 및 동작 테스트
 
-[GitHub Repository](https://github.com/janghojin/aws-docker-infra-project)
-
 ### 🔍 지능형 CCTV 프로젝트
 - AI 연구실 지능형 CCTV 프로젝트 참여
 - 프로젝트 개발 과정 참여
